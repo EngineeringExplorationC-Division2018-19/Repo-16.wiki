@@ -2,9 +2,9 @@
 ## NEED STATEMENT -1:
 Styles and patterns are to be created on cylindrical objects. There is a need for a machine which automates the process.
 INPUTS:
-1] Designers: Aniruddha, Anjali, Raghunandan, Rohit, Saieesh
-2] Clients     : Manikanta sir
-3] Users        : Manikanta sir
+* Designers: Aniruddha, Anjali, Raghunandan, Rohit, Saieesh
+* Clients     : Manikanta sir
+* Users        : Manikanta sir
 
 ## Questions which are asked:
 1.	Should it be fully automatic or semiautomatic?
