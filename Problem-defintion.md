@@ -1,4 +1,4 @@
-                          #  PROBLEM   STATEMENT
+                         
 ## NEED STATEMENT -1:
 Styles and patterns are to be created on cylindrical objects. There is a need for a machine which automates the process.
 INPUTS:
@@ -30,7 +30,7 @@ INPUTS:
 |3|Type of colors|	    Sketch pen /Fabric|
  
 ## 1.1	 Identifying on clients objectives gives:
-            (Design objectives)       
+                   
 1. It should be automatic.
 2. It should be user friendly
 3. It should consume less power.
@@ -51,19 +51,21 @@ Less weight	0	*	0	0	0
 User friendly	0	1	*	1	2
 Power consumption	0	1	0	*	1
 
-## By this we can see that we need a device which is (priority-wise):
+## By this we can see that we need a device which is:
 1. Automatic
 2. User friendly
 3. Power consumption 
 4. Less weight
 Based on the information gathered through interaction with client the problem statement is formulated. 
 1.3 Framing the Objectives:
+<br>
   1. It should be automatic device.
   2. It should be user friendly.
   3. It should consume less power
   4. It should be light and portable.
 The problem definition…
 ## Version 1.1:
+<br>
 
 Design an automated machine to draw different patterns on cylindrical object, which is user friendly and should consume less power. It should also be light in weight and portable.
 
@@ -82,10 +84,13 @@ Version 1.2:
  Design an automated machine to draw different patterns on cylindrical Cardboard, which is user friendly and should consume less power. It should also be light in weight and  portable .The maximum budget is 4000/-, the cylinder must a certain diameter and height of 10 cm &30 cm respectively and it should be done in 3 months.
 
 ## 1.5	Establishing the functions:
-      1. Print different patterns.
-      2. Multi colored patterns.
-      3. Wheels to enable portability
-      4. Drier to dry the paint
+
+<br>
+
+1. Print different patterns.
+2. Multi colored patterns.
+3. Wheels to enable portability
+4. Drier to dry the paint
      
       
 
