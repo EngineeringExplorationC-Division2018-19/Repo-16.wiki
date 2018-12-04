@@ -47,12 +47,12 @@ INPUTS:
  Priority among various objectives pair wise comparison chart.
 <br>
 
-|	          |Automatic	|Less weight	|User friendly	|Power consumption|Total|
-|--|--------------|---------------|---------------|-----------------|-----|
-|--|Automatic	  |*	        |1	        |1	        |1	          |3|
-|--|Less weight	  |0	        |*	        |0	        |0	          |0|
-|--|User friendly	  |0	        |1	        |*	        |1	          |2|
-|--|Power consumption|0	        |1	        |0	        |*	          |1|
+|--           |Automatic	|Less weight	|User friendly	|Power consumption|Total|
+|--------------|---------------|---------------|-----------------|-----|-----|
+|Automatic	  |*	        |1	        |1	        |1	          |3|
+|Less weight	  |0	        |*	        |0	        |0	          |0|
+|User friendly	  |0	        |1	        |*	        |1	          |2|
+|Power consumption|0	        |1	        |0	        |*	          |1|
 
 ## By this we can see that we need a device which is:
 1. Automatic
