@@ -58,7 +58,11 @@ The cylinder (mug) rotates on the axil of printer with marker gliding on the cer
 
 
 2.	CP 100 PRINTER: This device prints with multiple patterns and colors on a cylindrical object. 
- The machine rotates the cylinder rotates at a particular speed where the jet sprays spray different colors on the surface of it. Next the coated cylinder is taken into drier which helps in quick drying of the coated paint making the cylinder ready for next layer.        
+ The machine rotates the cylinder rotates at a particular speed where the jet sprays spray different colors on the surface of it. Next the coated cylinder is taken into drier which helps in quick drying of the coated paint making the cylinder ready for next layer.  
+
+![capture12](https://user-images.githubusercontent.com/42351042/49516808-767b4700-f8c0-11e8-94eb-6677423dbd37.PNG)
+
+                                                         fig:2      
                
  https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi1xJSX2YffAhWDbn0KHYCwBl0QjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dkz4Q9JlPbis&psig=AOvVaw1uyMfZ-gTlt461zJTDReCg&ust=1544065151975747
 
