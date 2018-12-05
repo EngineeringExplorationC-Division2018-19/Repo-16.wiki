@@ -67,6 +67,9 @@ This sub-system is responsible for providing the mechanical energy required for 
 
 5.	Required flowchart
 
+![capture5](https://user-images.githubusercontent.com/42776454/49491924-1c589280-f87c-11e8-91c4-f6d5c7bda62a.PNG)
+
+
 
 6.	BOM
 
