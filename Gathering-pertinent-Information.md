@@ -103,6 +103,9 @@ https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwje
 
  3. PVC 1cm diameter pipe:
 
+![capture16](https://user-images.githubusercontent.com/42351042/49517029-23ee5a80-f8c1-11e8-8700-3844d5b7f0c0.PNG)
+
+                                                        fig:6
 https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjwvPao24ffAhVZAXIKHf6lAJQQjRx6BAgBEAU&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fpvc-pipe-17185332597.html&psig=AOvVaw01P3SYl3OPpuPjic5m0tlb&ust=1544065752248404
 
 8. Calculate cost estimation for the existing solution:
