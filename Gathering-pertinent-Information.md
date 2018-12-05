@@ -93,7 +93,10 @@ https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiX
 
 
  2. Laser engraving and CNC plotter:
-                    
+
+![capture15](https://user-images.githubusercontent.com/42351042/49517028-2355c400-f8c1-11e8-936d-fe17566d6e28.PNG)
+
+                                                 fig:5                   
                        
 https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjeoNbh2offAhXHfrwKHdCmBTIQjRx6BAgBEAU&url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2FSmall-Cylindrical-Laser-Engraving-Machine-Can-Engrave-Cylindrical-Stainless-Steel-Automatic-DIY-Cutting-Plotter-CNC-Router%2F32900589141.html&psig=AOvVaw0kMKjWsiM7sOdwgde1scf9&ust=1544065599378520
  
