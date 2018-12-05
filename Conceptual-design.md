@@ -25,7 +25,7 @@ Design an automated machine to draw different patterns on cylindrical cardboard,
 
 ## GLASS BOX 
 
-![glass box](https://plus.google.com/u/2/photos/photo/104070739167323491232/6631348652240449842?authkey=CPqjmojW9sifvgE)
+![glassbox](https://user-images.githubusercontent.com/42510214/49490963-63448900-f878-11e8-80c8-c86c54f0f091.PNG)
 
 ### Morphological chart by exploring the other alternative means of achieving the sub functions
 
