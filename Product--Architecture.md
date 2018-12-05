@@ -28,6 +28,7 @@ PRODUCT ARCHITECTURE
 
 
 2.	Component hierarchy 
+![capture2](https://user-images.githubusercontent.com/42776454/49491105-f251a100-f878-11e8-9dcc-63d9ddd61c24.PNG)
 
 
 
