@@ -1,12 +1,12 @@
-INPUTS:
+# INPUTS:
 
-Sub-systems:
+### Sub-systems:
 
 1.	Control of the actuation on command of control unit
 
 2.	Actuation of rotation
 
-Tasks:
+### Tasks:
 
 1.	Identify major sub-systems
 
@@ -16,7 +16,7 @@ ii)	Control of the actuation on command of control unit
 2.	Identify interaction aspects
 i)	Control of the actuation on command of control unit:
 
-This sub-system is controlled by Arduino 
+### This sub-system is controlled by Arduino 
 
 ii)	Actuation of rotation:
 
@@ -36,7 +36,7 @@ This sub-system is responsible for providing the mechanical energy required for 
 4.	Make a ready test plan:
 
 
-OUTPUTS:
+## OUTPUTS:
 
 1.	Sub system identified:
 
