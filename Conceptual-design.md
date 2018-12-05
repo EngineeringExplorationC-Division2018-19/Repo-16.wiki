@@ -8,7 +8,8 @@ Design an automated machine to draw different patterns on cylindrical cardboard,
 
 ## Functional Structure 
 
-![functions](https://plus.google.com/u/2/photos/photo/104070739167323491232/6631345008639510818)
+![capture17](https://user-images.githubusercontent.com/42351042/49517844-22be2d00-f8c3-11e8-9c64-2f3dfacd8b55.PNG)
+
 
 ### List of inputs, outputs of the system
 
