@@ -68,16 +68,6 @@ This sub-system is responsible for providing the mechanical energy required for 
 
 6.	BOM
 
-|Sl no	|Part name |The material by which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
-|1	|DC motor  |---                                         |		3.5rpm moto|	1	     |--          
-                 |
-2	Micro controller	Arduino  mega		1	--
-3	Base	Acrylic sheet	50cm x30cm		Cutting 
-4	LED indicators	--	Colour indicating like green & red 	2	
-5	Holders
-	Plastic 	It should hold at least50gm weight 	2	Cutting
-6 	 Relay			1	---
-7	Jumper wires			10	---
 
 
 
