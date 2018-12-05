@@ -42,6 +42,9 @@ Design an automated machine to draw different patterns on cylindrical cardboard,
 
 Conceptual design 1:
 
+![capture10](https://user-images.githubusercontent.com/42351042/49493051-9be86080-f880-11e8-8939-68b43b13aab1.PNG)
+
+
 
 Conceptual design 2:
 ![concept2](https://user-images.githubusercontent.com/42510214/49491181-2cbb3e00-f879-11e8-877a-6e4012dcf23d.PNG)
