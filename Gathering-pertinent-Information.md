@@ -74,6 +74,9 @@ https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwi
 
 3. Semi-Automatic Cylinder Screen Printing Machine:
 It is a semi-automatic cylinder screen printing machines is suitable to decorate round or conical containers of plastic and glass. Fabricated of quality material and cutting edge technology, the machine model SSP-4 is featured with simple operation. High quality printing with accurate registration is the outcome. In addition, incorporated with the following features, our range of semi-automatic cylinder screen printing machines is the most versatile machine.
+
+![capture13](https://user-images.githubusercontent.com/42351042/49516897-b5a99800-f8c0-11e8-9ade-824f6f5548cc.PNG)
+                                                  fig:3
                                   
                                 
 https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiXwb_E2IffAhULcCsKHSRVBvoQjRx6BAgBEAU&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fsemi-automatic-cylinder-screen-printing-machine-1226571288.html&psig=AOvVaw1Y9PQopk_ZUsK48ocInU6M&ust=1544065006541164
