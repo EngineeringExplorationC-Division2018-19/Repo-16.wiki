@@ -92,13 +92,6 @@ https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjw
 
     2.For Semi-Automatic Cylinder Screen Printing Machine it costs Rs 2.5 lakh.
 
-Links and References:
-[1].https://cdn.instructables.com/FA7/ZIFL/HE7D9D24/FA7ZIFLHE7D9D24.LARGE.jpg?auto=webp&width=872&crop=3:2
-
-Fig 2: https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwinoqK_lZbdAhXLMI8KHSSFDCMQjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dkz4Q9JlPbis&psig=AOvVaw3FgLbeFJWakN3eroQgfTit&ust=1535766314273652
-Fig 3:
-https://m.indiamart.com/proddetail.php?i=1226571288
-
 
 	
 
