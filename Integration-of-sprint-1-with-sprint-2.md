@@ -1,5 +1,4 @@
-
-
+### Integrated structure
 ![img_20181201_101209872](https://user-images.githubusercontent.com/42351042/49492505-8c681800-f87e-11e8-8522-882a9616d035.jpg)
 
 
