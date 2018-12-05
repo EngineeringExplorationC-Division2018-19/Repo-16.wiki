@@ -57,6 +57,11 @@ The cylinder (mug) rotates on the axil of printer with marker gliding on the cer
                
  https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi1xJSX2YffAhWDbn0KHYCwBl0QjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dkz4Q9JlPbis&psig=AOvVaw1uyMfZ-gTlt461zJTDReCg&ust=1544065151975747
 
+https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwinoqK_lZbdAhXLMI8KHSSFDCMQjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dkz4Q9JlPbis&psig=AOvVaw3FgLbeFJWakN3eroQgfTit&ust=1535766314273652
+
+
+
+
 
 3. Semi-Automatic Cylinder Screen Printing Machine:
 It is a semi-automatic cylinder screen printing machines is suitable to decorate round or conical containers of plastic and glass. Fabricated of quality material and cutting edge technology, the machine model SSP-4 is featured with simple operation. High quality printing with accurate registration is the outcome. In addition, incorporated with the following features, our range of semi-automatic cylinder screen printing machines is the most versatile machine.
