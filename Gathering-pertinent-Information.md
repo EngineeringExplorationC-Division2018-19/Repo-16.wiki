@@ -85,6 +85,10 @@ https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiX
 7. Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 
  1.Servo motors:  
+
+![capture14](https://user-images.githubusercontent.com/42351042/49517027-2355c400-f8c1-11e8-8f86-8e8b6f662711.PNG)
+
+                                                 fig:4
 (https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi6hdzi2YffAhUMgrwKHYBoBrMQjRx6BAgBEAU&url=https%3A%2F%2Frobu.in%2Fproduct%2Ftowerpro-sg90-9gm-1-2kg-180-degree-rotation-servo-motor-good-quality%2F&psig=AOvVaw3BloN0ntCpripM8erFWn11&ust=1544065334902121)
 
 
