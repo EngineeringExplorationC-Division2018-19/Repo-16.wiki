@@ -74,7 +74,7 @@ This sub-system is responsible for providing the mechanical energy required for 
 6.	BOM
 
 
-![capture6](https://user-images.githubusercontent.com/42351042/49492048-b02a5e80-f87c-11e8-8795-6025134923e6.PNG)
+
 
 
 
@@ -85,6 +85,8 @@ This sub-system is responsible for providing the mechanical energy required for 
 
 INPUTS:
 1.	Fabricated system:
+
+![capture18](https://user-images.githubusercontent.com/42351042/49518901-c01a6080-f8c5-11e8-8230-083919231124.PNG)
 
 
 
