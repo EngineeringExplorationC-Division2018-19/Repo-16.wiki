@@ -76,6 +76,10 @@ PRODUCT ARCHITECTURE
 5.	Interaction between sub-systems:
 
 
+![capture3](https://user-images.githubusercontent.com/42351042/49491101-efef4700-f878-11e8-889a-72a46cccf1c6.PNG)
+
+
+
 
 
 
