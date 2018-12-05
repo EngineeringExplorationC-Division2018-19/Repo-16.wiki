@@ -44,10 +44,13 @@ Conceptual design 1:
 ![cd1](https://plus.google.com/u/2/photos/photo/104070739167323491232/6631352728824004770?authkey=CIPiwdKSk4v0nAE)
 
 Conceptual design 2:
-![cd2](https://plus.google.com/u/2/photos/photo/104070739167323491232/6631353611312275074?authkey=CNGqjbWo0tvqmAE)
+![concept2](https://user-images.githubusercontent.com/42510214/49491181-2cbb3e00-f879-11e8-877a-6e4012dcf23d.PNG)
+
+
+
 
 Conceptual design 3:
-![cd3](https://plus.google.com/u/2/photos/photo/104070739167323491232/6631354440252555938?authkey=CIjRk7r67YiN9QE)
+![concept3](https://user-images.githubusercontent.com/42510214/49491186-2d53d480-f879-11e8-804e-57811db81cd6.PNG)
 
 Conceptual 4:
-![cd4](https://plus.google.com/u/2/photos/photo/104070739167323491232/6631354709841298082?authkey=CODBiN72uMTVZg)
+![concept4](https://user-images.githubusercontent.com/42510214/49491187-2dec6b00-f879-11e8-95bc-d39cff9d5cea.PNG)
