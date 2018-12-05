@@ -3,7 +3,8 @@ Design an automated machine to draw different patterns on cylindrical cardboard,
 
 ## Use case diagram
 
-![use_case](https://plus.google.com/u/2/photos/photo/104070739167323491232/6631341204785919090)
+ ![concept](https://user-images.githubusercontent.com/42510214/49490712-3479e300-f877-11e8-89ed-8834a7215505.PNG)
+
 
 ## Functional Structure 
 
