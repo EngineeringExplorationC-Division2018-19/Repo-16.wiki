@@ -45,7 +45,7 @@ https://cdn.instructables.com/FA7/ZIFL/HE7D9D24/FA
 The cylinder (mug) rotates on the axil of printer with marker gliding on the ceramic surface. The marker’s position is changed in such a way that its gliding path creates patters on the mug. This can be adopted to make the mechanism of the creation of patterns on the cylindrical cardboard.
 
 ![mug plotter] 
-((https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjtm6S914ffAhVSU30KHQlSCh8QjRx6BAgBEAU&url=https%3A%2F%2Fwww.instructables.com%2Fid%2FMug-Plotter%2F&psig=AOvVaw2i5gmKh81Hl7PDsxfwNGsW&ust=1544064709089106                                          )    )
+((https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjtm6S914ffAhVSU30KHQlSCh8QjRx6BAgBEAU&url=https%3A%2F%2Fwww.instructables.com%2Fid%2FMug-Plotter%2F&psig=AOvVaw2i5gmKh81Hl7PDsxfwNGsW&ust=1544064709089106                                          
 
 
 
