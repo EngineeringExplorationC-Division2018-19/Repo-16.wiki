@@ -19,8 +19,9 @@ Design an automated machine to draw different patterns on cylindrical cardboard,
 |3| Data (Design data) |	Data (Desired prints on cylinder & indication) |
 
 ## BLACK BOX
+![input](https://user-images.githubusercontent.com/42510214/49490964-63dd1f80-f878-11e8-8c7c-021ab2ea1d92.PNG)
 
-![black box](https://plus.google.com/u/2/photos/photo/104070739167323491232/6631347785200478306?authkey=CLSYsfu-pZ21eA) 
+  
 
 ## GLASS BOX 
 
