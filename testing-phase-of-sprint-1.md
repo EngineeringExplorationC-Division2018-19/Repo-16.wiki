@@ -1,6 +1,10 @@
 Sprint 1: Testing Phase
 INPUTS:
 1.	Fabricated system:
+
+
+![capture9](https://user-images.githubusercontent.com/42351042/49492842-e9180280-f87f-11e8-90af-d7218a81d97a.PNG)
+
  
 
 2.	Test plan:
