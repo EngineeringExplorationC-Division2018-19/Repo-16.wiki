@@ -45,7 +45,8 @@ This sub-system is responsible for providing the mechanical energy required for 
 ### 4.	Required electronic circuit diagram:
 
 
-   
+   ![capture20](https://user-images.githubusercontent.com/42351042/49519991-5059a500-f8c8-11e8-86eb-11b243755bd9.PNG)
+
 
 
 
@@ -67,16 +68,16 @@ This sub-system is responsible for providing the mechanical energy required for 
 
 |Sl no|	Part name	|The material by which the part is made up of	|Description about the part	|Quantity required |Fabrication process if needed|
 |---|---|----|------|-----|-----|
-|1	|stepper motor 	|---	|30 rpm motor	|1	|--|
+|1	|stepper motor 	|---	|---	|1	|--|
 |2	|Micro controller   |---	|Arduino  uno		|1	|--|
 |3	|Base	Hard Foam Board |-- |--	|50cm x30cm		|Cutting| 
 |4	|Holders Acrylic sheet	|--- |--	|5	|Cutting|
-|5 	 |Relay		 	|-- |1	|--- |--|
+|5 	 |Drive		 	|-- |ln98	|1 |--|
 |6	|Jumper wires		|-- |--	|10	|---|
-
-
-
-
+|7      |Bread board   |-- |---|1|
+|8    | Adapter|---|12 volt|1|---|
+|9  |Servo motor|---|SG 90 Tower Pro Micro Servo Motor|1|---|
+|10|jumper wires|--|male to female|15|---|
 7.	Test Plan
 8.	Integration aspects details for next sub system
 
