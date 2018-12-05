@@ -35,3 +35,17 @@ Design an automated machine to draw different patterns on cylindrical cardboard,
 |Drying system|	Induction|	Fan|	Drier|	Hot air blower|	Drying in sun|
 |User control interface|	Bluetooth controlled interface|	Wi-Fi interface|	Wired controller|	Radio controlled interface	|Infrared remote control|
 |Indicator mode|	LED	|Beeper	|Tune	|Siren	|Notification on connected mobile|
+
+## conceptual models
+
+Conceptual design 1:
+![cd1](https://plus.google.com/u/2/photos/photo/104070739167323491232/6631352728824004770?authkey=CIPiwdKSk4v0nAE)
+
+Conceptual design 2:
+![cd2](https://plus.google.com/u/2/photos/photo/104070739167323491232/6631353611312275074?authkey=CNGqjbWo0tvqmAE)
+
+Conceptual design 3:
+![cd3](https://plus.google.com/u/2/photos/photo/104070739167323491232/6631354440252555938?authkey=CIjRk7r67YiN9QE)
+
+Conceptual 4:
+![cd4](https://plus.google.com/u/2/photos/photo/104070739167323491232/6631354709841298082?authkey=CODBiN72uMTVZg)
