@@ -43,6 +43,8 @@ This sub-system is responsible for providing the mechanical energy required for 
 
 
 ### 4.	Required electronic circuit diagram:
+
+
    
 
 
