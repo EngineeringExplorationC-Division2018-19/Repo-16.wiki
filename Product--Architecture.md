@@ -62,6 +62,11 @@ PRODUCT ARCHITECTURE
 
 
 4.	Geometric Layout:
+
+
+
+![capture2](https://user-images.githubusercontent.com/42351042/49491003-840cde80-f878-11e8-90ee-46e0e2c6408d.PNG)
+
  
  
 
