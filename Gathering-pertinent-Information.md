@@ -67,29 +67,25 @@ https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiX
 
 7. Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 
-
-
-
-
-
-1. Servo motors:  
-                                                        
+ 1.Servo motors:  
 (https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi6hdzi2YffAhUMgrwKHYBoBrMQjRx6BAgBEAU&url=https%3A%2F%2Frobu.in%2Fproduct%2Ftowerpro-sg90-9gm-1-2kg-180-degree-rotation-servo-motor-good-quality%2F&psig=AOvVaw3BloN0ntCpripM8erFWn11&ust=1544065334902121)
 
 
-2. Laser engraving and CNC plotter:
+ 2. Laser engraving and CNC plotter:
                     
                        
 https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjeoNbh2offAhXHfrwKHdCmBTIQjRx6BAgBEAU&url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2FSmall-Cylindrical-Laser-Engraving-Machine-Can-Engrave-Cylindrical-Stainless-Steel-Automatic-DIY-Cutting-Plotter-CNC-Router%2F32900589141.html&psig=AOvVaw0kMKjWsiM7sOdwgde1scf9&ust=1544065599378520
  
 
-3. PVC 1cm diameter pipe:
+ 3. PVC 1cm diameter pipe:
 
 https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjwvPao24ffAhVZAXIKHf6lAJQQjRx6BAgBEAU&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fpvc-pipe-17185332597.html&psig=AOvVaw01P3SYl3OPpuPjic5m0tlb&ust=1544065752248404
 
 8. Calculate cost estimation for the existing solution:
-1.For mug plotter  the estimated costs around Rs 4500.
-2. For Semi-Automatic Cylinder Screen Printing Machine it costs Rs 2.5 lakh.
+
+    1.For mug plotter  the estimated costs around Rs 4500.
+
+    2.For Semi-Automatic Cylinder Screen Printing Machine it costs Rs 2.5 lakh.
 
 Links and References:
 [1].https://cdn.instructables.com/FA7/ZIFL/HE7D9D24/FA7ZIFLHE7D9D24.LARGE.jpg?auto=webp&width=872&crop=3:2
@@ -99,19 +95,5 @@ Fig 3:
 https://m.indiamart.com/proddetail.php?i=1226571288
 
 
-*7th Question:
-Fig 4:
-https://www.amazon.in/Easy-Electronics-Gear-Motor-Geared/dp/B06XPC5Y7X/ref=sr_1_14?s=industrial&ie=UTF8&qid=1535613944&sr=1-14&keywords=servo+motors
-
-
-Fig 5:
-https://www.aliexpress.com/store/product/Small-Cylindrical-Laser-Engraving-Machine-Can-Engrave-Cylindrical-Stainless-Steel-Automatic-DIY-Cutting-Plotter-CNC-Router/3668075_32900589141.html?spm=2114.search0104.3.13.44846a9bvson2y&ws_ab_test=searchweb0_0,searchweb201602_2_10065_5910016_10068_5723115_5890016_5723715_10546_10548_5724716_5723815_10696_5723215_5723415_10084_5724016_5722215_10083_5724316_10618_10307_5724216_5970016_5723315_5724116_5723615_5722315_10059_5723015_5722115_5860016_100031_5723915_5725016_5724916_10103_5725116_5980016_5990016_5722415,searchweb201603_16,ppcSwitch_5&algo_expid=9f0ead6b-2882-47a4-8ebf-a6d31eb40e3d-2&algo_pvid=9f0ead6b-2882-47a4-8ebf-a6d31eb40e3d&priceBeautifyAB=0
- 
-Fig 6:
-https://www.amazon.com/eBoot-Pieces-Emitting-Diodes-Assorted/dp/B06XPV4CSH
-
-
-Fig 7:
-https://www.aliexpress.com/item/NuoNuoWell-Plastic-Outer-diameter-20mm-25mm-32mm-Plastic-PVC-Pipe-50cm-length-Water-Pipe-Garden-Irrigation/32837031398.html
 	
 
